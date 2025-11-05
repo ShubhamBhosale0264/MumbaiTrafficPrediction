@@ -1,0 +1,101 @@
+timestamp,location,traffic_volume,weather,day_of_week,hour
+2025-11-01 00:00:00,Marine Lines,2375,Rainy,Saturday,0
+2025-11-01 01:00:00,Bhandup,1298,Foggy,Saturday,1
+2025-11-01 02:00:00,Malad,706,Rainy,Saturday,2
+2025-11-01 03:00:00,Seawoods,1818,Rainy,Saturday,3
+2025-11-01 04:00:00,Andheri,1609,Clear,Saturday,4
+2025-11-01 05:00:00,Airoli,2103,Rainy,Saturday,5
+2025-11-01 06:00:00,Vashi,639,Rainy,Saturday,6
+2025-11-01 07:00:00,Ghansoli,622,Clear,Saturday,7
+2025-11-01 08:00:00,Powai,1699,Clear,Saturday,8
+2025-11-01 09:00:00,Airoli,2751,Rainy,Saturday,9
+2025-11-01 10:00:00,Airoli,752,Foggy,Saturday,10
+2025-11-01 11:00:00,Airoli,2798,Rainy,Saturday,11
+2025-11-01 12:00:00,Ghansoli,2840,Foggy,Saturday,12
+2025-11-01 13:00:00,Santacruz,1261,Foggy,Saturday,13
+2025-11-01 14:00:00,Mulund,864,Clear,Saturday,14
+2025-11-01 15:00:00,Borivali,2215,Rainy,Saturday,15
+2025-11-01 16:00:00,Nerul,2015,Clear,Saturday,16
+2025-11-01 17:00:00,Dadar,1221,Clear,Saturday,17
+2025-11-01 18:00:00,Churchgate,1442,Rainy,Saturday,18
+2025-11-01 19:00:00,Charni Road,1855,Foggy,Saturday,19
+2025-11-01 20:00:00,Ghansoli,2368,Foggy,Saturday,20
+2025-11-01 21:00:00,Seawoods,1618,Rainy,Saturday,21
+2025-11-01 22:00:00,Bandra,1700,Foggy,Saturday,22
+2025-11-01 23:00:00,Goregaon,1027,Foggy,Saturday,23
+2025-11-02 00:00:00,Ghansoli,878,Clear,Sunday,0
+2025-11-02 01:00:00,Nerul,2306,Rainy,Sunday,1
+2025-11-02 02:00:00,Colaba,669,Foggy,Sunday,2
+2025-11-02 03:00:00,Malad,2516,Foggy,Sunday,3
+2025-11-02 04:00:00,Chembur,2574,Clear,Sunday,4
+2025-11-02 05:00:00,Kurla,1016,Foggy,Sunday,5
+2025-11-02 06:00:00,Panvel,1835,Clear,Sunday,6
+2025-11-02 07:00:00,Andheri,2488,Rainy,Sunday,7
+2025-11-02 08:00:00,Belapur,1259,Clear,Sunday,8
+2025-11-02 09:00:00,Chembur,2320,Foggy,Sunday,9
+2025-11-02 10:00:00,Ghatkopar,942,Rainy,Sunday,10
+2025-11-02 11:00:00,Seawoods,511,Clear,Sunday,11
+2025-11-02 12:00:00,Malad,535,Foggy,Sunday,12
+2025-11-02 13:00:00,Bhandup,752,Foggy,Sunday,13
+2025-11-02 14:00:00,Panvel,1147,Clear,Sunday,14
+2025-11-02 15:00:00,Seawoods,1933,Rainy,Sunday,15
+2025-11-02 16:00:00,Panvel,1206,Rainy,Sunday,16
+2025-11-02 17:00:00,Panvel,2568,Clear,Sunday,17
+2025-11-02 18:00:00,Panvel,1938,Clear,Sunday,18
+2025-11-02 19:00:00,Vile Parle,1371,Rainy,Sunday,19
+2025-11-02 20:00:00,Santacruz,2999,Rainy,Sunday,20
+2025-11-02 21:00:00,Chembur,2062,Rainy,Sunday,21
+2025-11-02 22:00:00,Seawoods,2635,Clear,Sunday,22
+2025-11-02 23:00:00,Ghatkopar,1381,Rainy,Sunday,23
+2025-11-03 00:00:00,Marine Lines,2937,Foggy,Monday,0
+2025-11-03 01:00:00,Malad,653,Rainy,Monday,1
+2025-11-03 02:00:00,Chembur,629,Clear,Monday,2
+2025-11-03 03:00:00,Vile Parle,1027,Foggy,Monday,3
+2025-11-03 04:00:00,Borivali,2016,Clear,Monday,4
+2025-11-03 05:00:00,Churchgate,2004,Foggy,Monday,5
+2025-11-03 06:00:00,Charni Road,1797,Foggy,Monday,6
+2025-11-03 07:00:00,Vile Parle,566,Rainy,Monday,7
+2025-11-03 08:00:00,Andheri,2487,Rainy,Monday,8
+2025-11-03 09:00:00,Borivali,1525,Clear,Monday,9
+2025-11-03 10:00:00,Marine Lines,712,Foggy,Monday,10
+2025-11-03 11:00:00,Seawoods,2396,Clear,Monday,11
+2025-11-03 12:00:00,Powai,2464,Foggy,Monday,12
+2025-11-03 13:00:00,Kurla,2804,Rainy,Monday,13
+2025-11-03 14:00:00,Seawoods,1961,Foggy,Monday,14
+2025-11-03 15:00:00,Powai,1711,Clear,Monday,15
+2025-11-03 16:00:00,Thane,728,Rainy,Monday,16
+2025-11-03 17:00:00,Santacruz,1496,Clear,Monday,17
+2025-11-03 18:00:00,Powai,2169,Rainy,Monday,18
+2025-11-03 19:00:00,Andheri,2347,Foggy,Monday,19
+2025-11-03 20:00:00,Colaba,1359,Clear,Monday,20
+2025-11-03 21:00:00,Airoli,2139,Rainy,Monday,21
+2025-11-03 22:00:00,Kandivali,2197,Foggy,Monday,22
+2025-11-03 23:00:00,Vashi,586,Rainy,Monday,23
+2025-11-04 00:00:00,Churchgate,1600,Foggy,Tuesday,0
+2025-11-04 01:00:00,Ghatkopar,976,Foggy,Tuesday,1
+2025-11-04 02:00:00,Airoli,2541,Foggy,Tuesday,2
+2025-11-04 03:00:00,Mulund,2771,Clear,Tuesday,3
+2025-11-04 04:00:00,Malad,1800,Clear,Tuesday,4
+2025-11-04 05:00:00,Kurla,2318,Foggy,Tuesday,5
+2025-11-04 06:00:00,Thane,1619,Foggy,Tuesday,6
+2025-11-04 07:00:00,Malad,561,Rainy,Tuesday,7
+2025-11-04 08:00:00,Nerul,1720,Rainy,Tuesday,8
+2025-11-04 09:00:00,Churchgate,2782,Clear,Tuesday,9
+2025-11-04 10:00:00,Ghatkopar,1921,Foggy,Tuesday,10
+2025-11-04 11:00:00,Santacruz,2486,Foggy,Tuesday,11
+2025-11-04 12:00:00,Bhandup,1592,Clear,Tuesday,12
+2025-11-04 13:00:00,Ghatkopar,1528,Rainy,Tuesday,13
+2025-11-04 14:00:00,Chembur,2994,Rainy,Tuesday,14
+2025-11-04 15:00:00,Goregaon,925,Clear,Tuesday,15
+2025-11-04 16:00:00,Nerul,2328,Clear,Tuesday,16
+2025-11-04 17:00:00,Powai,2664,Foggy,Tuesday,17
+2025-11-04 18:00:00,Malad,2015,Rainy,Tuesday,18
+2025-11-04 19:00:00,Kharghar,1875,Rainy,Tuesday,19
+2025-11-04 20:00:00,Santacruz,2872,Rainy,Tuesday,20
+2025-11-04 21:00:00,Churchgate,2688,Foggy,Tuesday,21
+2025-11-04 22:00:00,Kurla,1134,Rainy,Tuesday,22
+2025-11-04 23:00:00,Marine Lines,2901,Foggy,Tuesday,23
+2025-11-05 00:00:00,Churchgate,2389,Rainy,Wednesday,0
+2025-11-05 01:00:00,Seawoods,2830,Clear,Wednesday,1
+2025-11-05 02:00:00,Goregaon,655,Clear,Wednesday,2
+2025-11-05 03:00:00,Mulund,1257,Rainy,Wednesday,3
